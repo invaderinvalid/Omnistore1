@@ -1,0 +1,21 @@
+# Delivery Demo Data
+# Format: order_id|user_id|sku|product_title|quantity|order_date|status|current_location|tracking_number
+
+ORDER-001|1|LAP-001|Gaming Laptop Pro|1|2025-10-28 10:30:00|in_warehouse|Main Warehouse|TRK1001
+ORDER-002|1|MOUSE-001|Gaming Mouse|2|2025-10-27 14:20:00|in_transit|Distribution Center - Chicago|TRK1002
+ORDER-003|2|DESK-001|Gaming Desk|1|2025-10-26 09:15:00|delivered|Customer Location|TRK1003
+ORDER-004|1|CHAIR-001|Gaming Chair|1|2025-10-29 16:45:00|in_warehouse|Warehouse B|TRK1004
+ORDER-005|3|MONITOR-001|4K Gaming Monitor|2|2025-10-25 11:00:00|in_transit|Local Delivery Hub|TRK1005
+ORDER-006|2|KEYBOARD-001|Mechanical Keyboard|1|2025-10-24 13:30:00|delivered|Customer Location|TRK1006
+ORDER-007|1|HEADSET-001|Gaming Headset|1|2025-10-30 08:00:00|in_warehouse|Main Warehouse|TRK1007
+ORDER-008|3|WEBCAM-001|HD Webcam|1|2025-10-23 10:45:00|in_transit|Regional Hub - NYC|TRK1008
+
+# Status codes:
+# - in_warehouse: Order is still in warehouse, can be cancelled
+# - in_transit: Order has left warehouse, cannot be cancelled (only return after delivery)
+# - delivered: Order delivered, can only be returned (within return window)
+
+# Cancellation policy:
+# - in_warehouse: Full cancellation & refund available
+# - in_transit: Cannot cancel, must wait for delivery then return
+# - delivered: Cannot cancel, must initiate return process
